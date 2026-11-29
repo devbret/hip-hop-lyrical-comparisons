@@ -36,7 +36,7 @@ Below are instructions for installing and running this application on a Linux ma
 
 7. Place your `.txt` input file at the root of this repo
 
-8. Edit the value for `INPUT_FILE` on line 8 of `app.py` to match your `.txt` filename
+8. Edit the value for `INPUT_FILE` on line 1 of `comparisons/config.py` to match your `.txt` filename
 
 9. Run the application: `python3 app.py`
 
